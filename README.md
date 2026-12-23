@@ -10,9 +10,9 @@
 | [10_Simple_LED](./10_Simple_LED/) | 첫 예제. 회로도에서 PCB, 거버 출력까지 |
 | [20_WheatstoneBridge](./20_WheatstoneBridge/) | 회로 시뮬레이션과 PCB를 하나의 회로도로 |
 | [22_4bitsFullAdder](./22_4bitsFullAdder/) | 계층 회로도, 논리 IC 보드 |
-| [30_Arduino](./30_Arduino/) | Arduino UNO 템플릿과 관련 보드 |
+| [50_Arduino](./50_Arduino/) | Arduino UNO 템플릿과 관련 보드 |
 | [70_Simulation](./70_Simulation/) | SPICE 시뮬레이션 전용 예제 |
-| [Applications](./Applications/) | 응용 예제(실험 키트, 외부 PCB 가져오기) |
+| [80_Applications](./80_Applications/) | 응용 예제(실험 키트, 외부 PCB 가져오기) |
 | [Docs](./Docs/) | KiCad 공식 설명서 |
 
 ---
@@ -49,7 +49,7 @@
 
 ## 2. Arduino
 
-### 심볼·풋프린트 편집기: [Arduino_UNO](./30_Arduino/Arduino_UNO/)
+### 심볼·풋프린트 편집기: [Arduino_UNO](./50_Arduino/Arduino_UNO/)
 KiCad 템플릿으로 Arduino UNO 쉴드의 외곽과 헤더를 만든다.
 <table>
     <tr>
@@ -59,10 +59,10 @@ KiCad 템플릿으로 Arduino UNO 쉴드의 외곽과 헤더를 만든다.
 </table>
 
 ### Arduino 관련 프로젝트
-[30_Arduino](./30_Arduino/) 폴더에 모아 두었다.
-* [Arduino UNO (ATmega328P)](./30_Arduino/UNO_ATmega328P/): Arduino_UNO 템플릿으로 만든 UNO 호환 보드(ATmega328P, 크리스털, 리셋, ICSP, PCB)
-* [Arduino UNO I2C LCD](./30_Arduino/Arduino_UNO_I2C_LCD/): Arduino UNO에서 PCF8574 I2C 확장 칩으로 16×2 LCD를 구동하는 회로(회로도만)
-* [nRF52840 UNO](./30_Arduino/nRF52840_UNO/): Adafruit Feather nRF52840 Express를 Arduino UNO 레이아웃에 맞춘 보드
+[50_Arduino](./50_Arduino/) 폴더에 모아 두었다.
+* [Arduino UNO (ATmega328P)](./50_Arduino/UNO_ATmega328P/): Arduino_UNO 템플릿으로 만든 UNO 호환 보드(ATmega328P, 크리스털, 리셋, ICSP, PCB)
+* [Arduino UNO I2C LCD](./50_Arduino/Arduino_UNO_I2C_LCD/): Arduino UNO에서 PCF8574 I2C 확장 칩으로 16×2 LCD를 구동하는 회로(회로도만)
+* [nRF52840 UNO](./50_Arduino/nRF52840_UNO/): Adafruit Feather nRF52840 Express를 Arduino UNO 레이아웃에 맞춘 보드
 
 ---
 
@@ -87,7 +87,7 @@ PCB 없이 회로도와 시뮬레이션만 다루는 예제를 [70_Simulation](.
 </table>
 
 ### 외부 PCB 가져오기
-* [Adafruit nRF52 Bluefruit Feather](./Applications/Adafruit_nRF52_Bluefruit/): [Eagle PCB](https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB)와 [3D 모델](https://github.com/adafruit/Adafruit_CAD_Parts/tree/main/4062%20nRF52840%20Feather)을 KiCad로 가져온 예제
+* [Adafruit nRF52 Bluefruit Feather](./80_Applications/Adafruit_nRF52_Bluefruit/): [Eagle PCB](https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB)와 [3D 모델](https://github.com/adafruit/Adafruit_CAD_Parts/tree/main/4062%20nRF52840%20Feather)을 KiCad로 가져온 예제
 
 <img src="images/circuitpython_4062-nRF52840-Feather.gif" alt="Adafruit Feather nRF52840 3D 모델" width="480" height="360">
 
@@ -95,11 +95,10 @@ PCB 없이 회로도와 시뮬레이션만 다루는 예제를 [70_Simulation](.
 (준비 중)
 
 ## Education
-강의·실습에 쓰는 보드 설계 모음이다(2026-11-22 합침).
+강의·실습에 쓰는 보드 설계 모음이다(2026-11-22 합침, 이후 `50_Arduino`·`80_Applications`로 재편).
 
 | 폴더 | 내용 |
 |---|---|
-| [Education/AD2_extension](./Education/AD2_extension/) | Analog Discovery 2용 확장 실험 키트(v0.9, v1.0) |
-| [Education/MCU_Board](./Education/MCU_Board/) | STM32, Raspberry Pi, AVR328 등 MCU 보드 |
-| [Education/Uno](./Education/Uno/) | Arduino Uno 보드 |
-| [Education/AI](./Education/AI/) | UNO 프로젝트(정리 전 사본) |
+| [80_Applications/AD2_extension](./80_Applications/AD2_extension/) | Analog Discovery 2용 확장 실험 키트(v0.9, v1.0) |
+| [80_Applications/MCU_Board](./80_Applications/MCU_Board/) | STM32, Raspberry Pi, AVR328 등 MCU 보드 |
+| [50_Arduino](./50_Arduino/) | Arduino Uno 보드 |
