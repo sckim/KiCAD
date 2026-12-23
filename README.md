@@ -78,7 +78,7 @@ PCB 없이 회로도와 시뮬레이션만 다루는 예제를 [70_Simulation](.
 
 ## 4. 응용 예제
 
-### [Analog Discovery 2와 UNO 또는 Adafruit nRF52 Bluefruit 연결](./Applications/Arduino_AD2Kit/)
+### [Analog Discovery 2와 UNO 또는 Adafruit nRF52 Bluefruit 연결](./80_Applications/AD2_extension/legacy_Arduino_AD2Kit/)
 <table>
     <tr>
         <td><img src="images/AD2_interface.png" alt="AD2 인터페이스 회로도" width="496" height="293"></td>
@@ -93,3 +93,13 @@ PCB 없이 회로도와 시뮬레이션만 다루는 예제를 [70_Simulation](.
 
 ### Texas Instruments EVM 보드 확장
 (준비 중)
+
+## Education
+강의·실습에 쓰는 보드 설계 모음이다(2026-11-22 합침).
+
+| 폴더 | 내용 |
+|---|---|
+| [Education/AD2_extension](./Education/AD2_extension/) | Analog Discovery 2용 확장 실험 키트(v0.9, v1.0) |
+| [Education/MCU_Board](./Education/MCU_Board/) | STM32, Raspberry Pi, AVR328 등 MCU 보드 |
+| [Education/Uno](./Education/Uno/) | Arduino Uno 보드 |
+| [Education/AI](./Education/AI/) | UNO 프로젝트(정리 전 사본) |
